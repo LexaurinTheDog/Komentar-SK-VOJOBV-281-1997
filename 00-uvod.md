@@ -28,7 +28,7 @@ Zákon má článkovú štruktúru. **Čl. I** obsahuje samotnú úpravu vojensk
 
 **Čl. II** mení prílohu zákona Národnej rady Slovenskej republiky č. 222/1996 Z. z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov a **Čl. III** upravuje účinnosť.
 
-Zákon bol od svojho vyhlásenia viackrát novelizovaný; komentované znenie zahŕňa zmeny účinné do 1. 4. 2025 vrátane úpravy zákazov vstupu, výnimiek a priestupkov (§ 9a až § 10) a súhlasu na výstavbu stavieb (§ 5 ods. 4 až 9).
+Zákon bol od svojho vyhlásenia viackrát novelizovaný; komentované znenie zahŕňa všetky zmeny účinné k 1. 4. 2025. Na neskoršie vloženie ustanovení poukazujú písmenné paragrafy (§ 8a, § 9a až § 9c, § 14a).
 
 ## Členenie komentára
 
